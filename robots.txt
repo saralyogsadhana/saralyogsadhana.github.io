@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saralyogsadhana.github.io/sitemap.xml
